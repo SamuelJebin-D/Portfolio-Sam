@@ -15,36 +15,31 @@ const Skills = () => {
       title: "Frontend",
       color: "neon-purple",
       skills: [
-        { name: "React", level: 95, icon: "⚛️" },
         { name: "TypeScript", level: 90, icon: "🔷" },
-        { name: "Next.js", level: 85, icon: "▲" },
-        { name: "Vue.js", level: 75, icon: "💚" },
-        { name: "Angular", level: 70, icon: "🅰️" },
+        { name: "JavaScript", level: 90, icon: "🔷" },
+        { name: "Angular", level: 90, icon: "🅰️" },
+        { name: "React", level: 75, icon: "⚛️" },
         { name: "Tailwind CSS", level: 90, icon: "🎨" },
       ]
     },
     {
       title: "Backend", 
-      color: "neon-cyan",
+      color: "neon-purple",
       skills: [
-        { name: "Node.js", level: 90, icon: "🟢" },
-        { name: "Express", level: 85, icon: "🚂" },
-        { name: "NestJS", level: 80, icon: "🐱" },
-        { name: "Python", level: 75, icon: "🐍" },
-        { name: "C#", level: 70, icon: "🔷" },
-        { name: "GraphQL", level: 80, icon: "🔗" },
+        { name: "C#", level: 90, icon: "🔷" },
+        { name: "Python", level: 80, icon: "🐍" },
+        { name: "Node.js", level: 60, icon: "🟢" },
       ]
     },
     {
       title: "Database & Tools",
-      color: "neon-green", 
+      color: "neon-purple", 
       skills: [
-        { name: "PostgreSQL", level: 85, icon: "🐘" },
-        { name: "MongoDB", level: 80, icon: "🍃" },
-        { name: "Redis", level: 75, icon: "🔴" },
-        { name: "Docker", level: 80, icon: "🐳" },
+        { name: "MySQL", level: 85 },
+        { name: "Azure AI Services", level: 80, icon: "🍃" },
         { name: "AWS", level: 75, icon: "☁️" },
         { name: "Git", level: 90, icon: "📂" },
+        { name: "Docker", level: 80, icon: "🐳" },
       ]
     },
   ];
@@ -143,7 +138,7 @@ const Skills = () => {
             ))}
           </div>
 
-          {/* Additional Skills */}
+          {/* Additional Skills
           <motion.div variants={cardVariants} className="mt-12 text-center">
             <h3 className="text-2xl font-semibold mb-6">Other Skills</h3>
             <div className="flex flex-wrap justify-center gap-3">
@@ -161,7 +156,7 @@ const Skills = () => {
                 </Badge>
               ))}
             </div>
-          </motion.div>
+          </motion.div> */}
         </motion.div>
       </div>
     </section>

@@ -7,7 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
-import { Mail, Phone, MapPin, Send, Github, Linkedin, Twitter } from "lucide-react";
+import { Mail, Phone, MapPin, Send, Github, Linkedin, Twitter, Code } from "lucide-react";
 
 const Contact = () => {
   const [ref, inView] = useInView({
@@ -50,27 +50,27 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email",
-      value: "john.doe@example.com",
+      value: "samueljebin.d@gmail.com",
       href: "mailto:john.doe@example.com"
     },
     {
       icon: Phone,
       title: "Phone",
-      value: "+1 (555) 123-4567",
+      value: "+9940903603",
       href: "tel:+15551234567"
     },
     {
       icon: MapPin,
       title: "Location",
-      value: "San Francisco, CA",
+      value: "Coimbatore ,Tamil Nadu",
       href: "#"
     }
   ];
 
   const socialLinks = [
-    { icon: Github, href: "#", label: "GitHub", color: "hover:text-white" },
-    { icon: Linkedin, href: "#", label: "LinkedIn", color: "hover:text-blue-400" },
-    { icon: Twitter, href: "#", label: "Twitter", color: "hover:text-blue-400" },
+    { icon: Github, href: "https://github.com/SamuelJebin-D", label: "GitHub", color: "hover:text-white" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/samuel-jebin-d-093a10257/", label: "LinkedIn", color: "hover:text-blue-400" },
+    { icon: Code , href: "https://leetcode.com/u/samueljebin/", label: "LeetCode", target: "_blank", rel: "noopener noreferrer", onClick: null },
   ];
 
   const containerVariants = {
@@ -108,7 +108,7 @@ const Contact = () => {
               Let's discuss how we can work together!
             </p>
           </motion.div>
-
+ 
           <div className="grid lg:grid-cols-2 gap-12">
             {/* Contact Form */}
             <motion.div variants={itemVariants}>

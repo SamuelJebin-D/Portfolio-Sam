@@ -69,27 +69,22 @@ const About = () => {
             {/* Content */}
             <motion.div variants={itemVariants} className="space-y-6">
               <h3 className="text-2xl md:text-3xl font-semibold mb-4">
-                Passionate Full Stack Developer
+                Passionate Software Engineer
               </h3>
               
               <p className="text-lg text-muted-foreground leading-relaxed">
-                With over 5 years of experience in web development, I specialize in creating 
-                modern, responsive applications using cutting-edge technologies. My journey 
-                started with a curiosity for how things work on the web, and it has evolved 
-                into a passion for crafting exceptional digital experiences.
+              With over one year of experience in web development, I specialize in building modern, responsive web applications using the latest technologies. I am committed to writing clean, maintainable code and designing user-centered interfaces that enhance the overall user experience.
               </p>
 
               <p className="text-lg text-muted-foreground leading-relaxed">
-                I believe in the power of clean code, user-centered design, and continuous 
-                learning. When I'm not coding, you can find me exploring new technologies, 
-                contributing to open-source projects, or sharing knowledge with the developer community.
+              I am highly adaptable and have a strong passion for exploring new technologies. My ability to quickly learn and apply new tools, frameworks, and development practices allows me to stay current in a fast-paced and evolving industry.
               </p>
 
               {/* Tech Stack */}
               <div className="pt-4">
                 <h4 className="text-xl font-semibold mb-4">Technologies I love working with:</h4>
                 <div className="flex flex-wrap gap-2">
-                  {["React", "TypeScript", "Node.js", "Next.js", "PostgreSQL", "MongoDB", "AWS", "Docker"].map((tech) => (
+                  {["ASP .NET", "TypeScript", "Angular.js", "React.js", "MySQL","AWS", "Azure AI Services","Python"].map((tech) => (
                     <Badge key={tech} variant="secondary" className="text-sm px-3 py-1">
                       {tech}
                     </Badge>
@@ -117,7 +112,7 @@ const About = () => {
             </motion.div>
           </div>
 
-          {/* Stats */}
+          {/* Stats
           <motion.div
             variants={itemVariants}
             className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16"
@@ -135,7 +130,7 @@ const About = () => {
                 <div className="text-muted-foreground">{stat.label}</div>
               </div>
             ))}
-          </motion.div>
+          </motion.div> */}
         </motion.div>
       </div>
     </section>

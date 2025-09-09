@@ -9,6 +9,7 @@ import Home from "./sections/Home";
 import About from "./sections/About";
 import Skills from "./sections/Skills";
 import Projects from "./sections/Projects";
+import Experience from "./sections/Experience";
 import Contact from "./sections/Contact";
 
 const Portfolio = () => {
@@ -124,6 +125,9 @@ const Portfolio = () => {
         </section>
         <section id="about">
           <About />
+        </section>
+        <section id="experience">
+          <Experience />
         </section>
         <section id="skills">
           <Skills />

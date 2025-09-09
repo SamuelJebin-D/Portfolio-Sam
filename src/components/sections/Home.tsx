@@ -1,11 +1,21 @@
 import { motion } from "framer-motion";
-import { ChevronDown, Github, Linkedin, Mail } from "lucide-react";
+import { ChevronDown, Github, Linkedin, Mail, Code } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Typewriter from "typewriter-effect";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 
 const Home = () => {
   const scrollToProjects = () => {
     const element = document.getElementById("projects");
+    if (element) {
+      const yOffset = -80;
+      const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+      window.scrollTo({ top: y, behavior: "smooth" });
+    }
+  };
+
+  const scrollToContact = () => {
+    const element = document.getElementById("contact");
     if (element) {
       const yOffset = -80;
       const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
@@ -39,7 +49,7 @@ const Home = () => {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 glow-text"
           >
-            John Doe
+            Samuel Jebin
           </motion.h1>
 
           {/* Typewriter Effect */}
@@ -53,10 +63,9 @@ const Home = () => {
               options={{
                 strings: [
                   "Full Stack Developer",
-                  "React Specialist", 
-                  "Node.js Expert",
-                  "UI/UX Enthusiast",
-                  "Problem Solver"
+                  "AI Engineer",
+                  "Cloud Enthusiast",
+                  
                 ],
                 autoStart: true,
                 loop: true,
@@ -93,13 +102,40 @@ const Home = () => {
               <ChevronDown className="ml-2 h-5 w-5" />
             </Button>
             
-            <Button 
-              variant="outline"
-              size="lg"
-              className="text-lg px-8 py-6 border-primary/50 hover:bg-primary/10"
-            >
-              Download CV
-            </Button>
+            <Dialog>
+              <DialogTrigger asChild>
+                <Button 
+                  variant="outline"
+                  size="lg"
+                  className="text-lg px-8 py-6 border-primary/50 hover:bg-primary/10"
+                >
+                  View Resume
+                </Button>
+              </DialogTrigger>
+              <DialogContent className="max-w-5xl w-[92vw] h-[85vh] p-0 overflow-hidden">
+                <DialogHeader className="px-6 pt-6 pb-2">
+                  <DialogTitle>Resume</DialogTitle>
+                </DialogHeader>
+                <div className="h-full">
+                  <iframe 
+                    src="/sam_resume.pdf"
+                    title="Samuel Jebin Resume"
+                    className="w-full h-[calc(85vh-64px)]"
+                  />
+                </div>
+                <div className="px-6 pb-6">
+                  <a
+                    href="/sam_resume.pdf"
+                    download
+                    className="text-primary underline"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    View Resume
+                  </a>
+                </div>
+              </DialogContent>
+            </Dialog>
           </motion.div>
 
           {/* Social Links */}
@@ -110,13 +146,17 @@ const Home = () => {
             className="flex justify-center space-x-6"
           >
             {[
-              { icon: Github, href: "#", label: "GitHub" },
-              { icon: Linkedin, href: "#", label: "LinkedIn" },
-              { icon: Mail, href: "#", label: "Email" },
+              { icon: Github, href: "https://github.com/SamuelJebin-D", label: "GitHub", target: "_blank", rel: "noopener noreferrer", onClick: null },
+              { icon: Linkedin, href: "https://www.linkedin.com/in/samuel-jebin-d-093a10257/", label: "LinkedIn", target: "_blank", rel: "noopener noreferrer", onClick: null },
+              { icon: Code, href: "https://leetcode.com/u/samueljebin/", label: "LeetCode", target: "_blank", rel: "noopener noreferrer", onClick: null },
+              { icon: Mail, href: "#", label: "Email", target: null, rel: null, onClick: scrollToContact },
             ].map((social, index) => (
               <motion.a
                 key={social.label}
                 href={social.href}
+                target={social.target}
+                rel={social.rel}
+                onClick={social.onClick ? (e) => { e.preventDefault(); social.onClick(); } : undefined}
                 whileHover={{ scale: 1.1, y: -2 }}
                 whileTap={{ scale: 0.95 }}
                 className="p-3 glass-card hover:bg-primary/10 transition-colors group"

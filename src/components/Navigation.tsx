@@ -8,6 +8,7 @@ const Navigation = () => {
   const navItems = [
     { id: "home", label: "Home" },
     { id: "about", label: "About" },
+    { id: "experience", label: "Experience" },
     { id: "skills", label: "Skills" },
     { id: "projects", label: "Projects" },
     { id: "contact", label: "Contact" },
@@ -55,7 +56,7 @@ const Navigation = () => {
             transition={{ delay: 0.2 }}
             className="text-2xl font-bold gradient-text"
           >
-            John Doe
+            Portfolio
           </motion.div>
 
           <div className="hidden md:flex items-center space-x-8">

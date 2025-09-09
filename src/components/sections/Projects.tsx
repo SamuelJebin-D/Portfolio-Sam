@@ -17,64 +17,45 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: "E-Commerce Platform",
-      description: "Full-stack e-commerce solution with React, Node.js, and Stripe integration. Features include user authentication, product management, shopping cart, and payment processing.",
+      title: "Stock Maintenace Web Application",
+      description: "Full-stack Stock maintenance Web Application with React, Node.js, and MySQL. Features include user authentication, Stock management, and Inventory management.",
       image: "/placeholder-project-1.jpg",
-      tags: ["React", "Node.js", "MongoDB", "Stripe", "JWT"],
+      tags: ["React", "Node.js", "MySQL", "JWT"],
       category: "Web",
       demoUrl: "#",
-      githubUrl: "#",
+      githubUrl: "https://github.com/SamuelJebin-D/Stock_maintenance",
     },
     {
       id: 2,
-      title: "Task Management App",
-      description: "Collaborative project management tool with real-time updates, drag-and-drop functionality, and team collaboration features built with React and Socket.io.",
+      title: "Document Query Bot using AI",
+      description: "An AI-driven solution that processes and stores uploaded documents in a vector database for efficient semantic search. Users can query the system using natural language, and it intelligently retrieves the relevant document, providing a secure, downloadable link to the corresponding certificate.",
       image: "/placeholder-project-2.jpg",
-      tags: ["React", "Socket.io", "PostgreSQL", "Tailwind"],
+      tags: ["Python", "Flask", "Azure AI (GPT-4o-mini)", "Azure Indexers","Azure Blob Storage"],
       category: "Web",
       demoUrl: "#",
-      githubUrl: "#",
+      githubUrl: "https://github.com/SamuelJebin-D/Document_Query_bot",
     },
     {
       id: 3,
-      title: "Weather Forecast API",
-      description: "RESTful API service providing weather forecasts with caching, rate limiting, and comprehensive documentation. Built with Node.js and Express.",
-      image: "/placeholder-project-3.jpg",
-      tags: ["Node.js", "Express", "Redis", "Docker"],
+      title: "AI ChatBot using Azure",
+      description: "Intelligent chatbot with natural language processing capabilities, integrated with multiple platforms and custom training data.",
+      image: "/placeholder-project-5.jpg",
+      tags: ["Python", "Azure AI Services", "Flask", "NLP"],
       category: "Backend",
       demoUrl: "#",
       githubUrl: "#",
     },
     {
       id: 4,
-      title: "React Native Fitness App",
-      description: "Cross-platform mobile application for fitness tracking with workout plans, progress monitoring, and social features.",
-      image: "/placeholder-project-4.jpg",
-      tags: ["React Native", "Firebase", "Redux"],
-      category: "Mobile",
-      demoUrl: "#",
-      githubUrl: "#",
-    },
-    {
-      id: 5,
-      title: "AI Chat Bot",
-      description: "Intelligent chatbot with natural language processing capabilities, integrated with multiple platforms and custom training data.",
-      image: "/placeholder-project-5.jpg",
-      tags: ["Python", "TensorFlow", "Flask", "NLP"],
-      category: "Backend",
-      demoUrl: "#",
-      githubUrl: "#",
-    },
-    {
-      id: 6,
-      title: "Portfolio Website",
-      description: "Modern, responsive portfolio website with smooth animations, dark mode, and optimized performance. Built with Next.js and Framer Motion.",
+      title: "Virtual Art Gallery",
+      description: "Worked on the API part of a project, Developed API and SP for the project",
       image: "/placeholder-project-6.jpg",
-      tags: ["Next.js", "Framer Motion", "TypeScript"],
-      category: "Web",
-      demoUrl: "#",
+      tags: ["ASP.NET", "mySQL"],
+      category: "Backend",
+      demoUrl: "https://github.com/SamuelJebin-D/Virtual_Art_Gallery",
       githubUrl: "#",
-    }
+    },
+    
   ];
 
   const categories = ["All", "Web", "Mobile", "Backend"];
@@ -217,9 +198,11 @@ const Projects = () => {
 
           {/* View More Button */}
           <motion.div variants={cardVariants} className="text-center mt-12">
-            <Button variant="outline" size="lg" className="btn-glow">
-              <Github className="w-5 h-5 mr-2" />
-              View More on GitHub
+            <Button variant="outline" size="lg" className="btn-glow" asChild>
+              <a href="https://github.com/SamuelJebin-D" target="_blank" rel="noopener noreferrer">
+                <Github className="w-5 h-5 mr-2" />
+                View More on GitHub
+              </a>
             </Button>
           </motion.div>
         </motion.div>
