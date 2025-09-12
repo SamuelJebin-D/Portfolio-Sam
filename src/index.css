@@ -150,4 +150,8 @@
   .project-card:hover {
     box-shadow: var(--shadow-glass), var(--shadow-glow-cyan);
   }
+
+  #lovable-badge {
+    display: none !important;
+  }
 }
